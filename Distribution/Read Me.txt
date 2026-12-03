@@ -1,0 +1,30 @@
+Pomo 1.3
+========
+
+For Apple silicon Macs (M1 or later) running macOS 14 or later.
+
+INSTALL
+1. Drag Pomo.app onto the Applications shortcut in this disk image.
+2. Open Pomo from Applications, then eject this disk image.
+3. Look for the colored circle or leaf in your menu bar. Pomo has no Dock icon.
+
+FIRST OPEN
+This personal build is locally signed and has not been notarized by Apple.
+macOS may block it when you first open it after downloading. If you trust the
+person who shared it, Apple's instructions explain the available approval:
+https://support.apple.com/en-us/102445
+
+After attempting to open it, the approval may be available in System Settings
+> Privacy & Security > Open Anyway. Managed Macs may restrict this option.
+
+USING POMO
+Set your focus and break durations, then start a session. The window hides;
+click the menu bar icon to reopen it. The window returns at completion.
+Focus is peach, breaks are mint, and Parking lot is lavender.
+
+Capture thoughts in Parking lot. Check off tasks, or click one to edit its
+title and notes. Changes save automatically. The timer keeps running while
+you use tasks. Your focus totals and tasks are stored locally on your Mac.
+
+This disk image contains only the app and installation instructions. It does
+not contain the creator's focus history, settings, or personal tasks.
